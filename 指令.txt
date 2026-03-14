@@ -1,0 +1,10 @@
+cd E:\12-word_addin\14-word-addin
+$env:PATH='C:\Program Files\nodejs;'+$env:PATH
+& 'C:\Program Files\nodejs\npm.cmd' run dev
+
+
+cd E:\12-word_addin\14-word-addin
+$env:PATH='C:\Program Files\nodejs;'+$env:PATH
+& 'C:\Program Files\nodejs\npm.cmd' run start:desktop
+
+Start-Process WINWORD.EXE

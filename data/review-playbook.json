@@ -1,0 +1,56 @@
+[
+  {
+    "id": "governing-law",
+    "title": "Missing governing law clause",
+    "severity": "medium",
+    "type": "missingAnyPattern",
+    "patterns": ["governing law", "laws of"],
+    "analysis": "The draft does not clearly allocate which law governs disputes, which can create forum fights and avoidable ambiguity.",
+    "suggestedFix": "Add a governing law sentence naming the jurisdiction and excluding conflict-of-law rules where appropriate."
+  },
+  {
+    "id": "termination",
+    "title": "Missing termination mechanics",
+    "severity": "medium",
+    "type": "missingAnyPattern",
+    "patterns": ["terminate", "termination", "for convenience", "for cause"],
+    "analysis": "The agreement lacks a clear exit path, making off-boarding, breach handling, and convenience termination harder to manage.",
+    "suggestedFix": "Add for-cause and, if needed, for-convenience termination language together with notice periods and post-termination obligations."
+  },
+  {
+    "id": "liability-cap",
+    "title": "No clear liability cap",
+    "severity": "high",
+    "type": "missingAnyPattern",
+    "patterns": ["limitation of liability", "aggregate liability", "liability cap", "total liability"],
+    "analysis": "There is no obvious cap on monetary exposure, which may leave liability uncapped for routine breaches.",
+    "suggestedFix": "Add a limitation of liability clause with an aggregate cap, clear carve-outs, and an exclusion of indirect losses where appropriate."
+  },
+  {
+    "id": "assignment",
+    "title": "Missing assignment control",
+    "severity": "low",
+    "type": "missingAnyPattern",
+    "patterns": ["assign", "assignment", "transfer this agreement"],
+    "analysis": "Without assignment language, contractual rights may transfer in unexpected ways during reorganizations or M&A events.",
+    "suggestedFix": "Add a clause restricting assignment except to permitted affiliates or successors, with consent requirements where needed."
+  },
+  {
+    "id": "broad-damages",
+    "title": "Broad damages exposure",
+    "severity": "high",
+    "type": "containsPattern",
+    "patterns": ["any and all damages", "all damages of every kind", "unlimited liability", "without limitation as to amount"],
+    "analysis": "The draft appears to expose a party to unusually broad damages without a balancing limitation framework.",
+    "suggestedFix": "Narrow the damages language and align it with an agreed liability cap and exclusions for consequential or indirect loss."
+  },
+  {
+    "id": "confidentiality-duration",
+    "title": "Confidentiality language may lack duration",
+    "severity": "low",
+    "type": "containsPattern",
+    "patterns": ["confidential information", "confidentiality"],
+    "analysis": "Confidentiality obligations appear present, but the clause may still need a survival period or carve-outs depending on the matter.",
+    "suggestedFix": "Check whether the clause includes permitted disclosures, return or destruction obligations, and a survival period."
+  }
+]

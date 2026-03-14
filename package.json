@@ -1,0 +1,41 @@
+{
+  "name": "counsel-flow-word-addin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:ui": "vite --host localhost --port 3010",
+    "dev:api": "tsx watch server/index.ts",
+    "dev-server": "concurrently -k -n ui,api -c cyan,magenta \"npm:dev:ui\" \"npm:dev:api\"",
+    "dev": "npm run dev-server",
+    "start": "npm run start:desktop",
+    "start:desktop": "office-addin-debugging start manifest.xml desktop --app word",
+    "stop": "office-addin-debugging stop manifest.xml",
+    "build": "vite build",
+    "check": "tsc --noEmit && vite build",
+    "validate": "office-addin-manifest validate manifest.xml"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.13.10",
+    "@types/office-js": "^1.0.581",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^5.1.4",
+    "concurrently": "^9.1.2",
+    "office-addin-debugging": "^6.0.6",
+    "office-addin-dev-certs": "^2.0.6",
+    "office-addin-manifest": "^2.1.2",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vite": "^7.3.1"
+  }
+}
